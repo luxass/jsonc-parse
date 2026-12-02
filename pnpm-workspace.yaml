@@ -13,8 +13,8 @@ catalogs:
     "@luxass/strip-json-comments": 2.0.2
 
   dev:
-    oxfmt: 0.75.0
-    oxlint: 1.90.0
+    oxfmt: 0.80.0
+    oxlint: 1.95.0
     oxlint-tsgolint: 7.0.2008
     publint: 0.3.25
     tsdown: 0.23.7
