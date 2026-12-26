@@ -196,8 +196,8 @@ catalogs:
       specifier: 0.3.25
       version: 0.3.25
     tsdown:
-      specifier: 0.23.10
-      version: 0.23.10
+      specifier: 0.23.11
+      version: 0.23.11
     typescript:
       specifier: 7.1.2
       version: 7.1.2
@@ -245,7 +245,7 @@ importers:
         version: 0.3.25
       tsdown:
         specifier: catalog:dev
-        version: 0.23.10(publint@0.3.25)(typescript@7.1.2)
+        version: 0.23.11(publint@0.3.25)(typescript@7.1.2)
       typescript:
         specifier: catalog:dev
         version: 7.1.2
@@ -1257,14 +1257,14 @@ packages:
     resolution: {integrity: sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==}
     engines: {node: '>=14.0.0'}
 
-  tsdown@0.23.10:
-    resolution: {integrity: sha512-xNdB3cr1deeYZl6if1b4GUcRN+3wO6bJSUj04Fd0Qtm6jWjQX29oybtPGSgDSqjt8qCOW6/qSwweK0qovOJnCw==}
+  tsdown@0.23.11:
+    resolution: {integrity: sha512-xxQ5u3Lnn0l32cQ34RvQOeY6TBpkTnNkYWaSE72tM8GsiO9I2qILBqanHJauJpTe9H5jzcLfAED0HSVoifRDXw==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
       '@arethetypeswrong/core': ^0.18.1
-      '@tsdown/css': 0.23.10
-      '@tsdown/exe': 0.23.10
+      '@tsdown/css': 0.23.11
+      '@tsdown/exe': 0.23.11
       '@vitejs/devtools': '*'
       publint: ^0.3.8
       tsx: '*'
@@ -2060,7 +2060,7 @@ snapshots:
 
   tinyrainbow@3.2.0: {}
 
-  tsdown@0.23.10(publint@0.3.25)(typescript@7.1.2):
+  tsdown@0.23.11(publint@0.3.25)(typescript@7.1.2):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
